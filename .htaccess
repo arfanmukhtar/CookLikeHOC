@@ -1,0 +1,30 @@
+# Enable mod_rewrite
+RewriteEngine On
+
+
+# About Page
+RewriteRule ^about-us/?$ pages/about.php [L,QSA]
+
+# Privacy Policy
+RewriteRule ^privacy-policy/?$ pages/privacy.php [L,QSA]
+
+# Cookie Policy
+RewriteRule ^cookie-policy/?$ pages/cookie.php [L,QSA]
+
+# Terms & Conditions
+RewriteRule ^terms-conditions/?$ pages/terms.php [L,QSA]
+
+# Contact Page
+RewriteRule ^contact-us/?$ pages/contact.php [L,QSA]
+
+# Category URLs
+RewriteRule ^category/([a-zA-Z0-9_-]+)/?$ category.php?slug=$1 [L,QSA]
+
+# Recipe URLs (optional, clean recipe links)
+RewriteRule ^recipe/([a-zA-Z0-9_-]+)/?$ recipe.php?slug=$1 [L,QSA]
+
+# Blog listing URL
+RewriteRule ^our-blog/?$ blogs.php [L,QSA]
+
+# Single blog URLs
+RewriteRule ^blog/([a-zA-Z0-9_-]+)/?$ blog.php?slug=$1 [L,QSA]
